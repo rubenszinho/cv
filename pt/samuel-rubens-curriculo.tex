@@ -17,24 +17,24 @@
 \vspace*{-12mm}
 
 \section{Resumo}
-Engenheiro de software com 5 anos de experiência construindo sistemas complexos do zero para grandes empresas, como Mercedes-Benz, Gerdau, Dexco e grandes grupos do agronegócio: motores de otimização, produtos de previsão, plataformas de dados e agentes de IA integrados a ERPs e equipamentos de campo. Full-stack com foco em plataforma e SRE, mantenho a infraestrutura enxuta construindo na edge, na Cloudflare. Fundador da Rubrion, onde lanço produtos SaaS e bibliotecas open source de agentes.
+Engenheiro de software com 5 anos de experiência construindo sistemas complexos do zero para grandes empresas, como Mercedes-Benz, Gerdau, Dexco e grandes grupos do agronegócio: motores de otimização, produtos de previsão, plataformas de dados e agentes de IA integrados a ERPs e equipamentos de campo. Conduzo projetos de ponta a ponta, da arquitetura e modelagem de dados à entrega e operação em produção, dimensionando a infraestrutura ao que cada produto precisa. Fundador da Rubrion, onde lanço produtos SaaS e bibliotecas open source de agentes.
 
 \section{Experiência}
 
 \cventry{Ago 2025--Atual}{Engenheiro de Software Sênior}{MT2 Data}{Remoto}{}{
 Produtos de dados e IA para clientes da indústria e do agronegócio, projetados e construídos de ponta a ponta.
 \begin{itemize}
-\item \textbf{Colmeia (agronegócio):} criei e lidero uma plataforma multi-tenant de agentes de IA que respondem decisões da fazenda pelo WhatsApp: 11 Cloudflare Workers e serviços de agentes, integrados ao John Deere Operations Center, Syngenta Cropwise, Solinftec e ao ERP Protheus.
+\item \textbf{Colmeia (agronegócio):} criei e lidero uma plataforma multi-tenant de agentes de IA que respondem decisões da fazenda pelo WhatsApp: um backend de múltiplos serviços com agentes especialistas, integrado ao John Deere Operations Center, Syngenta Cropwise, Solinftec e ao ERP Protheus.
 \item \textbf{Dexco:} criei a plataforma de planejamento de produção: um otimizador de programação linear (PuLP/CBC) que agenda pedidos respeitando capacidade da fábrica, cotas de vendedores e limites de clientes, com FastAPI, Celery, PostgreSQL e um planejador em React com arrastar e soltar e controle de acesso por perfil.
-\item \textbf{Mercedes-Benz e Gerdau:} migrei a previsão de demanda e de mercado (modelos em R; 82 modelos em 15 setores para a Gerdau) do Shiny para um produto white-label em React e Workers, o Vizionari, com um serviço assíncrono de simulação de cenários em R.
-\item \textbf{Plataforma de dados:} autor único do gateway de API com OAuth2 que entrega a clientes corporativos um data lake de 2.487 séries econômicas (Workers, R2, KV, sincronização via Airflow); implantei cofre de segredos próprio (Infisical) e acesso Zero Trust aos serviços.
+\item \textbf{Mercedes-Benz e Gerdau:} migrei a previsão de demanda e de mercado (modelos em R; 82 modelos em 15 setores para a Gerdau) do Shiny para um produto white-label em React, o Vizionari, com um serviço assíncrono de simulação de cenários em R.
+\item \textbf{Plataforma de dados:} autor único do gateway de API com OAuth2 que entrega a clientes corporativos um data lake de 2.487 séries econômicas (armazenamento de objetos, acesso por cliente, sincronização horária via Airflow); implantei cofre de segredos próprio (Infisical) e acesso Zero Trust aos serviços.
 \end{itemize}}
 
 \cventry{Out 2024--Atual}{Fundador e Engenheiro de Software}{\href{https://rubrion.com.br}{Rubrion}}{São Paulo}{}{
 \begin{itemize}
-\item \textbf{\href{https://rubry.ai}{Rubry}:} plataforma de agentes de IA com Hub de agentes, crédito pré-pago e apps Android/iOS, em Cloudflare Workers, Mastra e Workers AI.
+\item \textbf{\href{https://rubry.ai}{Rubry}:} plataforma de agentes de IA com Hub de agentes, crédito pré-pago e apps Android/iOS.
 \item \textbf{Open source:} \href{https://github.com/rubrion/mastra-cloudflare}{@rubrion/mastra-cloudflare} (agentes Mastra no Workers com servidor compatível com a OpenAI) e \href{https://github.com/rubrion/beholder}{Beholder} (kit de assistente dentro do app), ambos no npm.
-\item \textbf{SaaS:} \href{https://edgeletter.blog}{EdgeLetter} (newsletters e blogs), \href{https://curriclean.com}{CurriClean} (análise de currículo com IA), \href{https://gestus.app.br}{Gestus} (IA para escritórios de arquitetura), \href{https://barbearia.plus}{Barbearia Plus} e \href{https://tattoo.plus}{Tattoo Plus} (agenda e finanças para barbearias e estúdios de tatuagem), todos no Cloudflare Workers.
+\item \textbf{SaaS:} \href{https://edgeletter.blog}{EdgeLetter} (newsletters e blogs), \href{https://curriclean.com}{CurriClean} (análise de currículo com IA), \href{https://gestus.app.br}{Gestus} (IA para escritórios de arquitetura), \href{https://barbearia.plus}{Barbearia Plus} e \href{https://tattoo.plus}{Tattoo Plus} (agenda e finanças para barbearias e estúdios de tatuagem).
 \end{itemize}}
 
 \cventry{Dez 2025--Jun 2026}{Engenheiro de Software}{\href{https://geobrandmonitor.com}{GEO Brand Monitor}}{Remoto}{}{SaaS que monitora como as marcas aparecem em buscas e chats com IA: FastAPI, PostgreSQL com pgvector e Next.js 16 no Google Cloud Run.}
@@ -42,7 +42,7 @@ Produtos de dados e IA para clientes da indústria e do agronegócio, projetados
 \cventry{Jun 2024--Ago 2025}{Engenheiro de Software Pleno}{Magical (antiga Prisma Tech)}{Remoto}{}{
 \begin{itemize}
 \item \textbf{Rogues (\href{https://roguesnft.com}{roguesnft.com}):} liderei a arquitetura do login híbrido WalletConnect/OAuth e do staking on-chain; construí uma galeria de NFTs virtualizada e um marketplace integrado ao Shopify.
-\item \textbf{FinanSafe:} projetei a arquitetura full-stack de pagamentos recorrentes e planejamento financeiro com IA; montei CI/CD com deploys serverless e uma camada cache-aside.
+\item \textbf{FinanSafe:} projetei a arquitetura full-stack de pagamentos recorrentes e planejamento financeiro com IA; montei CI/CD e uma camada cache-aside.
 \end{itemize}}
 
 \cventry{Jul 2022--Mar 2024}{Estagiário de Engenharia de Software}{BTG Pactual}{Remoto}{}{
@@ -59,8 +59,8 @@ Produtos de dados e IA para clientes da indústria e do agronegócio, projetados
 
 \section{Competências}
 \cvitem{Linguagens}{TypeScript, Go, Python, R, SQL}
-\cvitem{Backend e IA}{Hono, FastAPI, NestJS, Celery, Mastra, Workers AI, tool calling da OpenAI, programação linear}
+\cvitem{Backend e IA}{FastAPI, Hono, NestJS, Celery, PostgreSQL, Mastra, tool calling de LLMs, programação linear}
 \cvitem{Frontend e mobile}{React, Next.js, Astro, Tailwind CSS, Flutter, Capacitor}
-\cvitem{Plataforma}{Cloudflare (Workers, D1, R2, Queues, Zero Trust), Docker, Kubernetes, Terraform, GitHub Actions, Railway, Azure, AWS}
+\cvitem{Plataforma}{Docker, Kubernetes, Terraform, GitHub Actions, AWS, Azure, Google Cloud, Cloudflare}
 
 \end{document}
