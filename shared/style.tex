@@ -1,0 +1,30 @@
+% Shared look for the English and Portuguese CVs: moderncv classic, one page,
+% ink text with one red accent (the rule under each section title).
+\moderncvstyle{classic}
+\moderncvcolor{black}
+\definecolor{color1}{HTML}{141413}
+\definecolor{color2}{HTML}{57564F}
+\definecolor{accent}{HTML}{E62B30}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[scale=0.94, top=0.9cm, bottom=0.8cm, left=1.2cm, right=1.2cm]{geometry}
+\setlength{\hintscolumnwidth}{3.3cm}
+
+\usepackage{enumitem}
+\setlist[itemize]{nosep, leftmargin=*, topsep=1pt}
+
+% Section titles span the line, with a red rule under them.
+\makeatletter
+\RenewDocumentCommand{\section}{sm}{%
+  \par\addvspace{1.6ex}%
+  \phantomsection{}%
+  \addcontentsline{toc}{section}{#2}%
+  \noindent{\color{color1}\large\bfseries #2}\par
+  \vspace{0.6ex}%
+  {\color{accent}\hrule height 0.8pt}%
+  \par\nobreak\addvspace{1ex}\@afterheading}
+\makeatother
+
+% Stable download links, published by the GitHub Action on every push.
+\newcommand{\cvurl}[1]{https://github.com/rubenszinho/cv/releases/latest/download/#1}

@@ -1,0 +1,63 @@
+\documentclass[10pt,a4paper,sans]{moderncv}
+\input{../shared/style}
+
+\name{Samuel}{Rubens}
+\title{Senior Software Engineer \textbar{} Platform \& AI Systems}
+\address{São Carlos, São Paulo}{Brazil}
+\phone[mobile]{+55~(11)~99256-2478}
+\email{contact@rubenszinho.dev}
+\homepage{rubenszinho.dev}
+\social[linkedin]{samuelrubens}
+\social[github]{rubenszinho}
+\extrainfo{\href{\cvurl{samuel-rubens-curriculo.pdf}}{Versão em português}}
+
+\begin{document}
+\makecvtitle
+\vspace*{-12mm}
+
+\section{Summary}
+Software engineer with 5 years of experience building complex systems from the ground up for large companies, including Mercedes-Benz, Gerdau, Dexco and large agribusiness groups: optimization engines, forecasting products, data platforms and AI agents wired into ERPs and field equipment. Full-stack with a platform and SRE focus, I keep infrastructure lean by building edge-first on Cloudflare. Founder of Rubrion, where I ship SaaS products and open-source agent libraries.
+
+\section{Experience}
+
+\cventry{Aug 2025--Present}{Senior Software Engineer}{MT2 Data}{Remote}{}{
+Data and AI products for industrial and agribusiness clients, designed and built end to end.
+\begin{itemize}
+\item \textbf{Colmeia (agribusiness):} created and lead a multi-tenant platform of AI agents that answer farm decisions over WhatsApp: 11 Cloudflare Workers plus agent services, integrated with John Deere Operations Center, Syngenta Cropwise, Solinftec and the Protheus ERP.
+\item \textbf{Dexco:} created the production-planning platform: a linear-programming optimizer (PuLP/CBC) that schedules orders against plant capacity, seller quotas and client limits, with FastAPI, Celery, PostgreSQL and a drag-and-drop React planner with role-based access.
+\item \textbf{Mercedes-Benz \& Gerdau:} moved demand and market forecasting (R models; 82 models across 15 sectors for Gerdau) off Shiny onto a white-label React and Workers product, Vizionari, with an asynchronous R scenario-simulation service.
+\item \textbf{Data platform:} sole author of the OAuth2 API gateway that serves a 2,487-series economic data lake to enterprise clients (Workers, R2, KV, Airflow sync); set up self-hosted secrets (Infisical) and Zero Trust access across services.
+\end{itemize}}
+
+\cventry{Oct 2024--Present}{Founder \& Software Engineer}{\href{https://rubrion.ai}{Rubrion}}{São Paulo}{}{
+\begin{itemize}
+\item \textbf{\href{https://rubry.ai}{Rubry}:} AI agent platform with an Agent Hub, prepaid credit and Android/iOS apps, on Cloudflare Workers, Mastra and Workers AI.
+\item \textbf{Open source:} \href{https://github.com/rubrion/mastra-cloudflare}{@rubrion/mastra-cloudflare} (Mastra agents on Workers behind an OpenAI-compatible server) and \href{https://github.com/rubrion/beholder}{Beholder} (in-app assistant kit), both on npm.
+\item \textbf{SaaS:} \href{https://edgeletter.blog}{EdgeLetter} (newsletters and blogs), \href{https://curriclean.com}{CurriClean} (AI CV matching) and \href{https://gestus.app.br}{Gestus} (AI for architecture firms), each on one Worker with D1, queues and Stripe.
+\end{itemize}}
+
+\cventry{Jun 2024--Aug 2025}{Software Engineer II}{Magical (formerly Prisma Tech)}{Remote}{}{
+\begin{itemize}
+\item \textbf{Rogues (\href{https://roguesnft.com}{roguesnft.com}):} led the architecture of hybrid WalletConnect/OAuth sign-in and on-chain staking; built a virtualized NFT gallery and a Shopify-integrated marketplace.
+\item \textbf{FinanSafe:} designed the full-stack architecture for recurring payments and AI financial planning; set up CI/CD with serverless deploys and a cache-aside layer.
+\end{itemize}}
+
+\cventry{Jul 2022--Mar 2024}{Software Engineering Intern}{BTG Pactual}{Remote}{}{
+\begin{itemize}
+\item Built features for the BTG Trader app (\href{https://apps.apple.com/app/btgtrader}{App Store}, \href{https://play.google.com/store/apps/details?id=com.btg.pactual.homebroker.mobile}{Google Play}) and maintained CI/CD and release automation in Azure DevOps.
+\end{itemize}}
+
+\cventry{2021--2022}{Junior Software Engineer}{U-Get}{Remote}{}{Flutter apps on internal data services; DevOps tooling for provisioning and monitoring microservices.}
+\cventry{2021}{Software Developer}{Zenith Aerospace (USP student team)}{São Carlos}{}{Open-source mobile app for tracking atmospheric probes (\href{https://github.com/zenitheesc/Zenith-Monitor}{GitHub}).}
+
+\section{Education}
+\cventry{2020--2025}{B.Sc. Computer Science}{University of São Paulo (USP)}{São Carlos}{}{Started in Computer Engineering (2020--2023) and transferred to Computer Science after the core engineering cycle.}
+\cvitem{Languages}{Portuguese (native), English (C1, Cambridge Advanced Certificate)}
+
+\section{Skills}
+\cvitem{Languages}{TypeScript, Go, Python, R, SQL}
+\cvitem{Backend \& AI}{Hono, FastAPI, NestJS, Celery, Mastra, Workers AI, OpenAI tool calling, linear programming}
+\cvitem{Frontend \& mobile}{React, Next.js, Astro, Tailwind CSS, Flutter, Capacitor}
+\cvitem{Platform}{Cloudflare (Workers, D1, R2, Queues, Zero Trust), Docker, Kubernetes, Terraform, GitHub Actions, Railway, Azure, AWS}
+
+\end{document}

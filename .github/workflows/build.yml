@@ -1,0 +1,48 @@
+# Builds both CVs on every push to main, fails if either is longer than one
+# page, and republishes them as the "latest" release, so these links never change:
+#   https://github.com/rubenszinho/cv/releases/latest/download/samuel-rubens-resume.pdf
+#   https://github.com/rubenszinho/cv/releases/latest/download/samuel-rubens-curriculo.pdf
+name: build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: xu-cheng/latex-action@v3
+        with:
+          root_file: |
+            en/samuel-rubens-resume.tex
+            pt/samuel-rubens-curriculo.tex
+          work_in_root_file_dir: true
+          compiler: pdflatex
+          args: -interaction=nonstopmode -halt-on-error
+
+      - name: One page each
+        run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          for f in en/samuel-rubens-resume.pdf pt/samuel-rubens-curriculo.pdf; do
+            p=$(pdfinfo "$f" | awk '/^Pages:/ {print $2}')
+            echo "$f: $p page(s)"; [ "$p" = 1 ]
+          done
+
+      - name: Publish as the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --yes --cleanup-tag 2>/dev/null || true
+          gh release create latest en/samuel-rubens-resume.pdf pt/samuel-rubens-curriculo.pdf \
+            --title "CV" --notes "Built from ${GITHUB_SHA::7}." --latest
